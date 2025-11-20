@@ -1,0 +1,25 @@
+langchain-core
+langchain
+
+langchain-openai
+openai
+
+pydantic
+
+grandalf
+python-dotenv
+
+numpy
+scikit-learn
+pandas
+
+
+#backup LLM 
+langchain-huggingface
+huggingface-hub
+transformers
+
+#connection
+flask
+flask-cors
+pymongo
